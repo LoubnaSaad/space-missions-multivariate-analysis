@@ -4,6 +4,8 @@
 
 **What separates one space mission from another, and can a few underlying factors explain why missions differ in cost, fuel, distance and crew?**
 
+**Skills:** multivariate analysis, clustering, PCA, factor analysis, R
+
 ---
 
 ## Approach
